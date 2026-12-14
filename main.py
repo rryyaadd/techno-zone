@@ -1672,16 +1672,6 @@ async def add_product(
         """, (
             name,
             price,
-            image_path,
-            description.strip(),
-            requires_chat,
-            requires_content
-        ))
-
-        db.commit()
-        db.close()
-
-        return action_response(
 
 ==========================================
 إضافة منتج مع رفع الصورة إلى Cloudinary
